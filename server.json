@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.moonlings/moonlings",
+  "title": "Moonlings — Local Business Intelligence",
+  "description": "AI visibility (ChatGPT/Perplexity), Google review gaps, and competitor scans for local business.",
+  "version": "0.4.0",
+  "websiteUrl": "https://moonlings.ai/mcp",
+  "icons": [
+    {
+      "src": "https://moonlings.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moonlings.ai/api/mcp"
+    }
+  ]
+}
